@@ -52,6 +52,8 @@ shared void handler(List<String> names, List<Integer> ages) {
 }
 ```
 
+## Special parameters
+
 In addition to binding request parameters by name, gyokuro can also inject
 "special parameters" by type:
 
