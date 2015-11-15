@@ -43,6 +43,15 @@ are supported, just like default values: in both case, the handler can still be
 called if no GET/POST value with this name exists. Hopefully, this just means
 that you have to put single backticks around the handler name.
 
+In case the request data contains an array of values, it is possible to bind it
+to a `List` of `String`s, `Integer`s, `Boolean`s or `Float`s (other type arguments
+are not supported):
+
+```ceylon
+shared void handler(List<String> names, List<Integer> ages) {
+}
+```
+
 In addition to binding request parameters by name, gyokuro can also inject
 "special parameters" by type:
 
